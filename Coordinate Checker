@@ -1,0 +1,8 @@
+local player = game:GetService("Players").LocalPlayer
+if player and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+    local position = player.Character.HumanoidRootPart.Position
+    setclipboard(tostring(position))
+    print("Copied Position: " .. tostring(position))
+else
+    warn("Character Isnt Fucking Found")
+end
